@@ -51,6 +51,17 @@
 			<button type = "button" id = "viewDayReportButton">View Day</button>
 			<button type = "button" id = "viewStudentReportButton">View Student</button><br><br>
 
+			<div id="checkinSection" style="display:none">
+				<button type="button" class="checkinCollapsible">Overrides</button>
+				<div class = "checkinContent" id ="top" >
+					<br>
+					In->In: Student checked in during checkout window (override) <br>
+					In->Out: Student selected check in during checkout hours, and meant to check out (mistake) <br>
+					Out->In: Student checked in during checkin window, and meant to check in (mistake) <br>
+					Out->Out: Student checked out during checkin window (override) <br>
+				</div>
+			</div>
+
 			<table>
 				<th><input id = "smartCheckInCheckBox" type = "checkbox"> Smart Check In Enabled</th>
 				<th>| In->In</th>
@@ -274,6 +285,20 @@
 
 			for (i = 0; i < importColl.length; i++) {
 			  importColl[i].addEventListener("click", function() {
+				this.classList.toggle("active");
+				var content = this.nextElementSibling;
+				if (content.style.display === "block") {
+				  content.style.display = "none";
+				} else {
+				  content.style.display = "block";
+				}
+			  });
+			}
+
+			var checkinColl = document.getElementsByClassName("checkinCollapsible");
+
+			for (i = 0; i < checkinColl.length; i++) {
+			  checkinColl[i].addEventListener("click", function() {
 				this.classList.toggle("active");
 				var content = this.nextElementSibling;
 				if (content.style.display === "block") {

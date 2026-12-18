@@ -181,3 +181,43 @@ h2{
 .importCollapsible.active:after {
   content: "\2796"; /* Unicode character for "minus" sign (-) */
 }
+
+/****************************/
+/* CSS for collapsible CheckIn Description area */
+/****************************/
+.checkinCollapsible {
+  background-color: #eee;
+  color: #444;
+  cursor: pointer;
+  padding: 4px;
+  width: 15%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Add background color to the button if it is clicked, and on mouse over (hover) */
+.checkinCollapsible.active, .checkinCollapsible:hover {
+  background-color: #ccc;
+}
+
+/* Style the collapsible content. Note: hidden by default */
+.checkinContent {
+  padding: 0 18px;
+  display: none;
+  overflow: hidden;
+  background-color: #02243E;
+}
+
+.checkinCollapsible:after {
+  content: '\02795'; /* Unicode character for "plus" sign (+) */
+  font-size: 13px;
+  color: white;
+  float: right;
+  margin-left: 5px;
+}
+
+.checkinCollapsible.active:after {
+  content: "\2796"; /* Unicode character for "minus" sign (-) */
+}
