@@ -8,6 +8,7 @@ import {admins, people, configuration, realTimeDataBase, loadExternalHTML, initF
 
 const toolsSection = $('#toolsSection');
 const importSection = $('#importSection');
+const checkinSection = $('#checkinSection');
 const usersPresentSection = $('#usersPresentSection');
 const studentEditSection = $('#studentEditSection');
 const permWarning = $('#permWarning');
@@ -1208,6 +1209,7 @@ function setup(){
             if(doc.data().admin) { // this is the admin field in the document
                 toolsSection.css('display', 'block');
                 importSection.css('display', 'block');
+                checkinSection.css('display', 'block');
                 studentEditSection.css('display','block');
             }
         })
